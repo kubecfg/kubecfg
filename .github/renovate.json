@@ -24,6 +24,12 @@
       "matchManagers": ["gomod"],
       "matchPackageNames": ["k8s.io/**", "sigs.k8s.io/**"],
       "groupName": "kubernetes"
+    },
+    {
+      "description": "Hold until k8s.io moves to structured-merge-diff/v7 (k8s.io v0.38?). Newer kube-openapi and kustomize v0.21.3 use v7, k8s.io v0.37.x still uses v6, so they don't build together. Remove this rule when k8s.io catches up.",
+      "matchManagers": ["gomod"],
+      "matchPackageNames": ["k8s.io/kube-openapi", "sigs.k8s.io/kustomize/**"],
+      "enabled": false
     }
   ],
   "customManagers": [
