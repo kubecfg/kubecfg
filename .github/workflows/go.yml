@@ -85,7 +85,7 @@ jobs:
           ko build -B --platform linux/amd64,linux/arm/v7,linux/arm64 --tags ${tag}
 
       - if: matrix.os == 'ubuntu-latest' && github.event_name == 'push'
-        uses: oras-project/setup-oras@ac735097e22fe643015b0d19645f7c9a69942128 # v2.0.4
+        uses: oras-project/setup-oras@7aaaa39a92a58d993bf61fb110ec1fe52ce4b965 # v2.0.5
 
       # Wasm OCI artifact layout: https://tag-runtime.cncf.io/wgs/wasm/deliverables/wasm-oci-artifact/
       - name: Push kubecfg-show.wasm OCI artifact to ghcr
