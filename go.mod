@@ -15,7 +15,7 @@ require (
 	github.com/klauspost/compress v1.20.5
 	github.com/kubecfg/ursonnet v0.1.1
 	github.com/kubecfg/yaml/v2 v2.4.2
-	github.com/kubernetes-sigs/kro v0.10.0
+	github.com/kubernetes-sigs/kro v0.11.0
 	github.com/mattn/go-isatty v0.0.24
 	github.com/onsi/ginkgo/v2 v2.36.0
 	github.com/onsi/gomega v1.45.0
